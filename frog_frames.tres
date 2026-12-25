@@ -1,0 +1,304 @@
+[gd_resource type="SpriteFrames" load_steps=49 format=3]
+
+[ext_resource type="Texture2D" path="res://Frog_art/idle_0.png" id="1_idle_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/idle_1.png" id="2_idle_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/idle_2.png" id="3_idle_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/idle_3.png" id="4_idle_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/walk_0.png" id="5_walk_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/walk_1.png" id="6_walk_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/walk_2.png" id="7_walk_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/walk_3.png" id="8_walk_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_0.png" id="9_jump_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_1.png" id="10_jump_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_2.png" id="11_jump_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_3.png" id="12_jump_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_4.png" id="13_jump_4"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_5.png" id="14_jump_5"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_6.png" id="15_jump_6"]
+[ext_resource type="Texture2D" path="res://Frog_art/jump_7.png" id="16_jump_7"]
+[ext_resource type="Texture2D" path="res://Frog_art/attack_0.png" id="17_attack_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/attack_1.png" id="18_attack_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/attack_2.png" id="19_attack_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/attack_3.png" id="20_attack_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/tongue_0.png" id="21_tongue_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/tongue_1.png" id="22_tongue_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/tongue_2.png" id="23_tongue_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/ripper_0.png" id="24_ripper_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/ripper_1.png" id="25_ripper_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/ripper_2.png" id="26_ripper_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/ripper_3.png" id="27_ripper_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/ripper_4.png" id="28_ripper_4"]
+[ext_resource type="Texture2D" path="res://Frog_art/cling_0.png" id="29_cling_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/cling_1.png" id="30_cling_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/kick_0.png" id="31_kick_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/kick_1.png" id="32_kick_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_0.png" id="33_glide_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_1.png" id="34_glide_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_2.png" id="35_glide_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_3.png" id="36_glide_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_loop_0.png" id="37_glide_loop_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/glide_loop_1.png" id="38_glide_loop_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/dash_0.png" id="39_dash_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/dash_1.png" id="40_dash_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/dash_2.png" id="41_dash_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_attack_0.png" id="42_air_attack_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_attack_1.png" id="43_air_attack_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_attack_2.png" id="44_air_attack_2"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_attack_3.png" id="45_air_attack_3"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_tongue_0.png" id="46_air_tongue_0"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_tongue_1.png" id="47_air_tongue_1"]
+[ext_resource type="Texture2D" path="res://Frog_art/air_tongue_2.png" id="48_air_tongue_2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 12.0,
+"texture": ExtResource("1_idle_0")
+}, {
+"duration": 1.5,
+"texture": ExtResource("2_idle_1")
+}, {
+"duration": 0.7,
+"texture": ExtResource("3_idle_2")
+}, {
+"duration": 1.5,
+"texture": ExtResource("4_idle_3")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_walk_3")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_jump_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_jump_1")
+}],
+"loop": false,
+"name": &"jump_crouch",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_jump_2")
+}],
+"loop": false,
+"name": &"jump_launch",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_jump_3")
+}],
+"loop": true,
+"name": &"jump_rise",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_jump_4")
+}],
+"loop": true,
+"name": &"fall_start",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_jump_5")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_jump_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jump_7")
+}],
+"loop": false,
+"name": &"land",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("17_attack_0")
+}, {
+"duration": 0.8,
+"texture": ExtResource("18_attack_1")
+}, {
+"duration": 1.2,
+"texture": ExtResource("19_attack_2")
+}, {
+"duration": 1.5,
+"texture": ExtResource("20_attack_3")
+}],
+"loop": false,
+"name": &"attack_hand",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": ExtResource("21_tongue_0")
+}, {
+"duration": 5.6,
+"texture": ExtResource("22_tongue_1")
+}, {
+"duration": 1.2,
+"texture": ExtResource("23_tongue_2")
+}],
+"loop": false,
+"name": &"attack_tongue",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("24_ripper_0")
+}, {
+"duration": 1.5,
+"texture": ExtResource("25_ripper_1")
+}, {
+"duration": 2.5,
+"texture": ExtResource("26_ripper_2")
+}, {
+"duration": 1.5,
+"texture": ExtResource("27_ripper_3")
+}, {
+"duration": 1.5,
+"texture": ExtResource("28_ripper_4")
+}],
+"loop": false,
+"name": &"ripper",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_cling_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_cling_1")
+}],
+"loop": true,
+"name": &"wall_cling",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_kick_0")
+}, {
+"duration": 1.5,
+"texture": ExtResource("32_kick_1")
+}],
+"loop": false,
+"name": &"wall_kick",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_glide_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_glide_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_glide_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_glide_3")
+}],
+"loop": false,
+"name": &"glide_enter",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_glide_loop_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_glide_loop_1")
+}],
+"loop": true,
+"name": &"glide_loop",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_glide_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_glide_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_glide_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_glide_0")
+}],
+"loop": false,
+"name": &"glide_exit",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 0.8,
+"texture": ExtResource("39_dash_0")
+}, {
+"duration": 2.0,
+"texture": ExtResource("40_dash_1")
+}, {
+"duration": 0.8,
+"texture": ExtResource("41_dash_2")
+}],
+"loop": false,
+"name": &"dash",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("42_air_attack_0")
+}, {
+"duration": 0.8,
+"texture": ExtResource("43_air_attack_1")
+}, {
+"duration": 1.2,
+"texture": ExtResource("44_air_attack_2")
+}, {
+"duration": 1.5,
+"texture": ExtResource("45_air_attack_3")
+}],
+"loop": false,
+"name": &"attack_hand_air",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": ExtResource("46_air_tongue_0")
+}, {
+"duration": 5.6,
+"texture": ExtResource("47_air_tongue_1")
+}, {
+"duration": 1.2,
+"texture": ExtResource("48_air_tongue_2")
+}],
+"loop": false,
+"name": &"attack_tongue_air",
+"speed": 20.0
+}]
