@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Frog_art/wall.png" id="1_tex"]
+
+[sub_resource type="RectangleShape2D" id="shape_wall"]
+size = Vector2(144, 540)
+
+[node name="Wall" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+offset = Vector2(0, -280)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -270)
+shape = SubResource("shape_wall")

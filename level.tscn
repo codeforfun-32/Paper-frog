@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://dlkynncxsoj4s"]
+
+[ext_resource type="Texture2D" uid="uid://wgcb1kuju6i" path="res://Frog_art/bg1_mountains.png" id="bg1_mountains"]
+[ext_resource type="Texture2D" uid="uid://bs7v1eotjb12v" path="res://Frog_art/bg2_hills.png" id="bg2_hills"]
+[ext_resource type="Texture2D" uid="uid://dbqssgdc3a2no" path="res://Frog_art/bg3_forest.png" id="bg3_forest"]
+[ext_resource type="Texture2D" uid="uid://c4jhjj1dlftki" path="res://Frog_art/bg4_trees.png" id="bg4_trees"]
+[ext_resource type="Texture2D" uid="uid://c11afs0t2nsnq" path="res://Frog_art/bg5_near.png" id="bg5_near"]
+[ext_resource type="PackedScene" path="res://crate.tscn" id="crate"]
+[ext_resource type="PackedScene" path="res://enemy_ball.tscn" id="enemy"]
+[ext_resource type="Texture2D" uid="uid://d2gcseb6klc83" path="res://Frog_art/fg1_cover.png" id="fg1_cover"]
+[ext_resource type="Texture2D" uid="uid://cbi6nujhuf1m0" path="res://Frog_art/fg2_leaves.png" id="fg2_leaves"]
+[ext_resource type="Texture2D" uid="uid://cwxldwamtmjsv" path="res://Frog_art/play_ground.png" id="ground"]
+[ext_resource type="Script" uid="uid://civhrgvkhjnnn" path="res://level_parallax.gd" id="lscript"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="player"]
+[ext_resource type="Texture2D" uid="uid://b4jap2lqtranv" path="res://Frog_art/bg0_sky.png" id="sky"]
+[ext_resource type="PackedScene" path="res://wall.tscn" id="wall"]
+
+[sub_resource type="RectangleShape2D" id="floor_shape"]
+size = Vector2(8000, 60)
+
+[node name="Level" type="Node2D" unique_id=1623767326]
+script = ExtResource("lscript")
+
+[node name="SkyLayer" type="CanvasLayer" parent="." unique_id=1264055228]
+layer = -100
+
+[node name="Sky" type="Sprite2D" parent="SkyLayer" unique_id=1084402256]
+position = Vector2(-960, -861)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("sky")
+centered = false
+
+[node name="Mountains" type="Node2D" parent="." unique_id=585928069]
+
+[node name="Sprite2D" type="Sprite2D" parent="Mountains" unique_id=1898045575]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("bg1_mountains")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="Hills" type="Node2D" parent="." unique_id=982051660]
+
+[node name="Sprite2D" type="Sprite2D" parent="Hills" unique_id=946621809]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("bg2_hills")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="Forest" type="Node2D" parent="." unique_id=1320465484]
+
+[node name="Sprite2D" type="Sprite2D" parent="Forest" unique_id=628948113]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("bg3_forest")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="Trees" type="Node2D" parent="." unique_id=1297892894]
+
+[node name="Sprite2D" type="Sprite2D" parent="Trees" unique_id=1840340324]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("bg4_trees")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="NearTrees" type="Node2D" parent="." unique_id=1568089872]
+
+[node name="Sprite2D" type="Sprite2D" parent="NearTrees" unique_id=834277310]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("bg5_near")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="Ground" type="Sprite2D" parent="." unique_id=1506163741]
+texture_repeat = 2
+position = Vector2(-4096, 0)
+texture = ExtResource("ground")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 8192, 420)
+
+[node name="GroundFill" type="ColorRect" parent="." unique_id=769879413]
+offset_left = -8000.0
+offset_top = 415.0
+offset_right = 8000.0
+offset_bottom = 3000.0
+color = Color(0.137, 0.102, 0.169, 1)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=151956443]
+position = Vector2(0, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=753942311]
+shape = SubResource("floor_shape")
+
+[node name="EnemyBall1" parent="." unique_id=1557824950 instance=ExtResource("enemy")]
+position = Vector2(230, 70)
+
+[node name="EnemyBall2" parent="." unique_id=21002577 instance=ExtResource("enemy")]
+position = Vector2(640, 70)
+
+[node name="Crate1" parent="." unique_id=52420237 instance=ExtResource("crate")]
+position = Vector2(-230, 70)
+
+[node name="WallA" parent="." unique_id=884168010 instance=ExtResource("wall")]
+position = Vector2(900, 70)
+
+[node name="WallB" parent="." unique_id=1277125839 instance=ExtResource("wall")]
+position = Vector2(1344, 70)
+
+[node name="Player" parent="." unique_id=1285260782 instance=ExtResource("player")]
+
+[node name="FrontCover" type="Node2D" parent="." unique_id=411361678]
+
+[node name="Sprite2D" type="Sprite2D" parent="FrontCover" unique_id=1424661707]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("fg1_cover")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
+
+[node name="FrontLeaves" type="Node2D" parent="." unique_id=563405412]
+
+[node name="Sprite2D" type="Sprite2D" parent="FrontLeaves" unique_id=268167127]
+texture_repeat = 2
+position = Vector2(-5120, -800)
+texture = ExtResource("fg2_leaves")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 12288, 1200)
